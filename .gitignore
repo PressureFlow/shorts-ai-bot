@@ -1,0 +1,8 @@
+# Файл .gitignore
+.env
+*.db
+*.sqlite3
+downloads/
+__pycache__/
+.venv/
+venv/

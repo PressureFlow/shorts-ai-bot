@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  vidiq_bot:
+    build: .
+    container_name: vidiq_ai_bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      # Пробрасываем базу данных и папку загрузок наружу, чтобы данные сохранялись
+      - ./bot_database.db:/app/bot_database.db
+      - ./downloads:/app/downloads
